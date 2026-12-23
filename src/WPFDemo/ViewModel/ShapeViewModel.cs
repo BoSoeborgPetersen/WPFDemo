@@ -10,16 +10,16 @@ public partial class ShapeViewModel : ObservableRecipient, IRecipient<IsAddingLi
 
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(CanvasCenter))]
-    Point position = new(200, 200);
+    public partial Point Position { get; set; } = new(200, 200);
 
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(Center))]
     [NotifyPropertyChangedFor(nameof(CanvasCenter))]
-    Size size = new(100, 100);
+    public partial Size Size { get; set; } = new(100, 100);
 
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(SelectedColor))]
-    bool isSelected;
+    public partial bool IsSelected { get; set; }
 
     public Vector Center => (Vector)Size / 2;
     public Point CanvasCenter => Position + Center;

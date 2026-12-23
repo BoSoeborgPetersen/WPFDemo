@@ -36,7 +36,7 @@ public partial class MainViewModel : ObservableRecipient, IRecipient<UndoRedoCha
 
     [ObservableProperty]
     [NotifyCanExecuteChangedFor(nameof(RemoveShapeCommand))]
-    ShapeViewModel selectedShape;
+    public partial ShapeViewModel SelectedShape { get; set; }
 
     [RelayCommand(CanExecute = nameof(CanRemoveShape))]
     void RemoveShape()
@@ -51,7 +51,7 @@ public partial class MainViewModel : ObservableRecipient, IRecipient<UndoRedoCha
 
     [ObservableProperty]
     [NotifyCanExecuteChangedFor(nameof(RemoveLineCommand))]
-    LineViewModel selectedLine;
+    public partial LineViewModel SelectedLine { get; set; }
 
     [RelayCommand(CanExecute = nameof(CanRemoveLine))]
     void RemoveLine() => undoRedo.AddAndExecute(new RemoveLineCommand(Lines, SelectedLine));

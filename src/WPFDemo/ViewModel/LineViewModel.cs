@@ -3,8 +3,8 @@
 public partial class LineViewModel : ObservableObject
 {
     [ObservableProperty]
-    ShapeViewModel from;
+    public partial ShapeViewModel From { get; set; }
 
     [ObservableProperty]
-    ShapeViewModel to;
+    public partial ShapeViewModel To { get; set; }
 }
