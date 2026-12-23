@@ -6,7 +6,7 @@ The WPF Demo shows how to create a UML Editor (without giving too much away, or 
 If this is too much to start with, look at the [Super Simple MVVM Demo](https://github.com/BoSoeborgPetersen/SuperSimpleMVVMDemo) first. For more features, see the [Advanced WPF Demo](https://github.com/BoSoeborgPetersen/AdvancedWPFDemo).
 
 ## Older versions
-The current version uses .NET 8. Earlier versions are part of this repository's history:
+The current version uses .NET 11. Earlier versions are part of this repository's history:
 
 | Version | Code |
 |---|---|
