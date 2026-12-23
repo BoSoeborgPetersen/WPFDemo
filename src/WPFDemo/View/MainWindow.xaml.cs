@@ -1,4 +1,4 @@
-﻿namespace _02350Demo.View;
+﻿namespace WPFDemo.View;
 
 public partial class MainWindow : Window
 {

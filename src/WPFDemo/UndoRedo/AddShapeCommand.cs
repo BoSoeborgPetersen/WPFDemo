@@ -1,4 +1,4 @@
-﻿namespace _02350Demo.UndoRedo;
+﻿namespace WPFDemo.UndoRedo;
 
 public record AddShapeCommand(ObservableCollection<ShapeViewModel> Shapes, ShapeViewModel Shape) : IUndoRedoCommand
 {

@@ -1,4 +1,4 @@
-﻿namespace _02350Demo.Service;
+﻿namespace WPFDemo.Service;
 
 public sealed class MouseService
 {

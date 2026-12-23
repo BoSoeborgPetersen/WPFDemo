@@ -1,4 +1,4 @@
-﻿namespace _02350Demo.ViewModel;
+﻿namespace WPFDemo.ViewModel;
 
 public partial class LineViewModel : ObservableObject
 {

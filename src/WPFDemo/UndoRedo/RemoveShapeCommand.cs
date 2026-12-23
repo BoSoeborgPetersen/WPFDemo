@@ -1,4 +1,4 @@
-﻿namespace _02350Demo.UndoRedo;
+﻿namespace WPFDemo.UndoRedo;
 
 public record RemoveShapeCommand(ObservableCollection<ShapeViewModel> Shapes, ObservableCollection<LineViewModel> Lines, ShapeViewModel ShapeToRemove, List<LineViewModel> LinesToRemove) : IUndoRedoCommand
 {

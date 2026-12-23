@@ -1,8 +1,8 @@
-﻿<Application x:Class="_02350Demo.View.App"
+﻿<Application x:Class="WPFDemo.View.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:v="clr-namespace:_02350Demo.View"
-             xmlns:vm="clr-namespace:_02350Demo.ViewModel"
+             xmlns:v="clr-namespace:WPFDemo.View"
+             xmlns:vm="clr-namespace:WPFDemo.ViewModel"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
         <DataTemplate DataType="{x:Type vm:ShapeViewModel}">

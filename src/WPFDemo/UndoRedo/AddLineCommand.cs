@@ -1,4 +1,4 @@
-﻿namespace _02350Demo.UndoRedo;
+﻿namespace WPFDemo.UndoRedo;
 
 public record AddLineCommand(ObservableCollection<LineViewModel> Lines, LineViewModel Line) : IUndoRedoCommand
 {

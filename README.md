@@ -1,17 +1,17 @@
-# 02350Demo
+# WPFDemo
 Demo for DTU (Technical University of Denmark) course 02350.
 
-Shows how to create a UML Editor in WPF (without giving too much away, or being too complicated).
+The WPF Demo shows how to create a UML Editor (without giving too much away, or being too complicated).
 
-If this is too much to start with, look at [02350SuperSimpleMVVMDemo](https://github.com/BoSoeborgPetersen/02350SuperSimpleMVVMDemo) first. For more features, see [02350AdvancedDemo](https://github.com/BoSoeborgPetersen/02350AdvancedDemo).
+If this is too much to start with, look at the [Super Simple MVVM Demo](https://github.com/BoSoeborgPetersen/SuperSimpleMVVMDemo) first. For more features, see the [Advanced WPF Demo](https://github.com/BoSoeborgPetersen/AdvancedWPFDemo).
 
 ## Older versions
-Earlier versions of this demo used to live in separate repositories. They are kept here as branches:
+The current version uses .NET 8. Earlier versions are part of this repository's history:
 
-| Branch | .NET version | Originally from |
-|---|---|---|
-| [`archive/02350-Demo-net48`](https://github.com/BoSoeborgPetersen/02350Demo/tree/archive/02350-Demo-net48) | .NET Framework 4.8 | `02350Demo` folder of the `02350-Demo` repository |
-| [`archive/WPFDemo-net46`](https://github.com/BoSoeborgPetersen/02350Demo/tree/archive/WPFDemo-net46) | .NET Framework 4.6 | `WPFDemo` repository |
+| Version | Code |
+|---|---|
+| .NET Framework 4.8 | [`a8605d2`](https://github.com/BoSoeborgPetersen/WPFDemo/tree/a8605d21f8bf73101cb61c8b0b3a0bb3bd1d58bf) |
+| .NET Framework 4.6 | [`eac268a`](https://github.com/BoSoeborgPetersen/WPFDemo/tree/eac268a7e455fb34a78d272373bb8f5b47fef172) |
 
 ## License
 [MIT](LICENSE)
